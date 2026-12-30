@@ -183,6 +183,7 @@ interface LedgerDao {
     @Query("SELECT * FROM payment_transactions WHERE propertyId = :propertyId ORDER BY paymentDate DESC, id DESC")
     fun observePaymentsByProperty(propertyId: Long): Flow<List<PaymentTransactionEntity>>
 
+
     @Query(
         """
         SELECT * FROM ledger_charges
