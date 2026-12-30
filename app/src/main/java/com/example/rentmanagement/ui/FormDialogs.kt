@@ -19,6 +19,7 @@ import com.example.rentmanagement.data.local.entity.ExpenseCategory
 import com.example.rentmanagement.data.local.entity.FloorEntity
 import com.example.rentmanagement.data.local.entity.LedgerChargeEntity
 import com.example.rentmanagement.data.local.entity.PaymentMode
+import com.example.rentmanagement.data.local.entity.PaymentTransactionEntity
 import com.example.rentmanagement.data.local.entity.PropertyEntity
 import com.example.rentmanagement.data.local.entity.PropertyType
 import com.example.rentmanagement.data.local.entity.TenantEntity

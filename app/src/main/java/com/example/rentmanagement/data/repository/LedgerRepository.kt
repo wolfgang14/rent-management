@@ -271,7 +271,7 @@ class RoomLedgerRepository(
             charges = ledgerDao.getOpenChargesForTenant(tenantId),
             paymentAmount = amount,
         )
-        result.updatedCharges.forEach(ledgerDao::updateCharge)
+        result.updatedCharges.forEach { ledgerDao.updateCharge(it) }
         return result
     }
 

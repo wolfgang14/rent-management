@@ -59,7 +59,7 @@ fun ContactPickerButton(onContactSelected: (name: String, phone: String) -> Unit
     val permission = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission(),
     ) { granted ->
-        if (granted && pendingContactPicker) picker.launch()
+        if (granted && pendingContactPicker) picker.launch(null)
         pendingContactPicker = false
     }
 
@@ -68,7 +68,7 @@ fun ContactPickerButton(onContactSelected: (name: String, phone: String) -> Unit
             if (ContextCompat.checkSelfPermission(context, Manifest.permission.READ_CONTACTS) ==
                 PackageManager.PERMISSION_GRANTED
             ) {
-                picker.launch()
+                picker.launch(null)
             } else {
                 pendingContactPicker = true
                 permission.launch(Manifest.permission.READ_CONTACTS)
