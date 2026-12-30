@@ -11,6 +11,8 @@ import com.example.rentmanagement.data.local.entity.FloorEntity
 import com.example.rentmanagement.data.local.entity.PropertyEntity
 import com.example.rentmanagement.data.local.entity.TenantEntity
 import com.example.rentmanagement.data.local.entity.UnitEntity
+import com.example.rentmanagement.data.local.entity.LedgerChargeEntity
+import com.example.rentmanagement.data.local.entity.PaymentTransactionEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao
